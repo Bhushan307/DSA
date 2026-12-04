@@ -23,14 +23,6 @@ I am solving DSA problems daily using Java as part of my placement and interview
 - Trees & Graphs
 - Dynamic Programming
 
-## 📅 Daily Progress
-
-| Day | Problems Solved | Status |
-|---|---:|---|
-| Day 01 | 3 | Pending |
-| Day 02 | 3 | Pending |
-| Day 03 | 3 | Pending |
-
 ## 💻 Language
 Java
 
